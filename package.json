@@ -1,0 +1,14 @@
+{
+  "name": "le-roy",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Seeds as manifestations of the 42i system: rotation and broadcast, stated so a build can disagree.",
+  "scripts": {
+    "icons": "node scripts/icons.mjs",
+    "build": "node scripts/icons.mjs && node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "verify": "node scripts/verify.mjs",
+    "isotope": "python3 scripts/validate-spec.py features/roundel.feature --brine \"$HOME/projects/kb/projects/scripts/brine\""
+  }
+}
